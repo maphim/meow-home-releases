@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "0.14.4",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.4/MeowHome-58.apk",
-  "sha256": "bac0e49e5a462af038509b9e68a4399c2c9444f5b472f88ddc2033a211f46ec9",
-  "sizeBytes": 2289805,
-  "notes": "0.14.4 (code 58): màn hình chờ khôi phục (chạm đồng hồ / >màn hình chờ) 3 kiểu NieR·Pixel·Doodle ăn theo theme launcher, mèo pixel chuẩn brand Meow Phim. Nền 0.14.3 trong suốt không viền, 0.14.2 dock tinh tế + app Hồ sơ công việc + tìm call/sms/teams. Idle 0 frame/6s."
+  "versionCode": 59,
+  "versionName": "0.14.5",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.5/MeowHome-59.apk",
+  "sha256": "7ee281ea5025800b67ca8c8e04de2472e1355307dacc90572b673027aebc476d",
+  "sizeBytes": 2289801,
+  "notes": "0.14.5 (code 59): bỏ hẳn icon mèo khỏi màn hình chờ theo chốt thẩm mỹ owner — chỉ còn đồng hồ/ngày/âm lịch/thông tin trên nền từng kiểu. Nền 0.14.4 màn hình chờ 3 kiểu + nền khoá MeowDoodleLock.png trong Pictures."
 }
