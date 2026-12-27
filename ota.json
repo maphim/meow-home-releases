@@ -1,8 +1,8 @@
 {
-  "versionCode": 61,
-  "versionName": "0.14.7",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.7/MeowHome-61.apk",
-  "sha256": "cc60b383ed4d11de8cac835355a64fdf653225b265123221a220c0fb0c39cbee",
+  "versionCode": 62,
+  "versionName": "0.14.8",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.8/MeowHome-62.apk",
+  "sha256": "1ffaf55c32d2736a0e51ae99736e01da4d8794f43bf7382a1ca6218865d91f5d",
   "sizeBytes": 2306185,
-  "notes": "0.14.7 (code 61): bộ hình nền tường Doodle (wallpaper set) trong Cài đặt > Giao diện — Arcade/Hoàng hôn/Bạc hà/Chàm, đổi cả màn hình chờ; font theo theme cho ngày giờ/thời tiết từ 0.14.6."
+  "notes": "0.14.8 (code 62): cỡ chữ tiêu đề tin tức bằng hàng thời tiết (12sp) theo góp ý owner — danh sách gọn, liền mạch. Nền 0.14.7 bộ hình nền tường, 0.14.5 bỏ icon mèo màn hình chờ."
 }
