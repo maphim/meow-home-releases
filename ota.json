@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "0.14.8",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.8/MeowHome-62.apk",
-  "sha256": "1ffaf55c32d2736a0e51ae99736e01da4d8794f43bf7382a1ca6218865d91f5d",
+  "versionCode": 63,
+  "versionName": "0.14.9",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.9/MeowHome-63.apk",
+  "sha256": "5825d59d0e81111483dbe9646a432b9d1297f8b17e11612b0d11899a0470a295",
   "sizeBytes": 2306185,
-  "notes": "0.14.8 (code 62): cỡ chữ tiêu đề tin tức bằng hàng thời tiết (12sp) theo góp ý owner — danh sách gọn, liền mạch. Nền 0.14.7 bộ hình nền tường, 0.14.5 bỏ icon mèo màn hình chờ."
+  "notes": "0.14.9 (code 63): font theo theme áp hết cho chi tiết bài viết + màn Thời tiết + hộp thoại Cập nhật (Doodle ra Geist Mono toàn app); thân bài giữ 15sp đọc dài. Nền 0.14.8 cỡ chữ tin tức bằng hàng thời tiết."
 }
