@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "0.14.5",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.5/MeowHome-59.apk",
-  "sha256": "7ee281ea5025800b67ca8c8e04de2472e1355307dacc90572b673027aebc476d",
+  "versionCode": 60,
+  "versionName": "0.14.6",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.6/MeowHome-60.apk",
+  "sha256": "84768fb4c1ee642442a4f4efc4bfd89e893973ba20cbca2bc2d6d59f8c138577",
   "sizeBytes": 2289801,
-  "notes": "0.14.5 (code 59): bỏ hẳn icon mèo khỏi màn hình chờ theo chốt thẩm mỹ owner — chỉ còn đồng hồ/ngày/âm lịch/thông tin trên nền từng kiểu. Nền 0.14.4 màn hình chờ 3 kiểu + nền khoá MeowDoodleLock.png trong Pictures."
+  "notes": "0.14.6 (code 60): font theo theme áp đầy đủ cho ngày giờ + thời tiết ở màn hình chính (Doodle ra Geist Mono đồng bộ, số giờ Jersey pixel). Nền 0.14.5 bỏ icon mèo màn hình chờ, 0.14.3 trong suốt không viền, Teams hồ sơ công việc."
 }
