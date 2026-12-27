@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "0.14.15",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.15/MeowHome-69.apk",
-  "sha256": "b1b605ec1ff28e51ef49147313bbf10a565f32e9398bd56dafd83eee3bb68516",
-  "sizeBytes": 2306333,
-  "notes": "0.14.15 (code 69): sửa lỗi khoá máy tự bật sáng màn hình (turnScreenOn) — nay màn khoá thay thế chỉ hiện khi bật sáng để mở khoá; tắt màn hình là tắt hẳn."
+  "versionCode": 70,
+  "versionName": "0.14.16",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.16/MeowHome-70.apk",
+  "sha256": "026907c72e63b9421ca50e9fa497c7538e479588fd2322d55ac823a0d7471f60",
+  "sizeBytes": 2306341,
+  "notes": "0.14.16 (code 70): hết nháy màn hình trắng lúc bật sáng mở khoá — nền cửa sổ màn khoá thay thế đặt sẵn theo kiểu đang dùng. Nền 0.14.15 sửa lỗi khoá máy tự bật sáng, 0.14.14 thay màn khoá vuốt mở."
 }
