@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "0.14.2",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.2/MeowHome-56.apk",
-  "sha256": "da40aafb3d2a52b7a4a2eabc6c5ab3b2d9043f3e64faf49feedd4c666b2bb286",
+  "versionCode": 57,
+  "versionName": "0.14.3",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.3/MeowHome-57.apk",
+  "sha256": "eddd23750386536b76610467d8ce64ec3ffe7f9822ac5492a1fae5c04433ec94",
   "sizeBytes": 2289801,
-  "notes": "0.14.2 (code 56): dock + pill thời tiết tinh tế hơn (bỏ khung từng ô, icon trần, chip lưới mềm, pill nền mờ). Nền tảng 0.14.1: tìm call/sms/teams, app Hồ sơ công việc, lưới app hiện ngay từ cache, theme Doodle. Idle 0 frame/6s trên máy thật."
+  "notes": "0.14.3 (code 57): pill thời tiết + dock trong suốt không viền (chốt thẩm mỹ owner) — nội dung nổi thẳng trên nền tường. Nền tảng 0.14.2: dock tinh tế, tìm call/sms/teams, app Hồ sơ công việc, theme Doodle, lưới app hiện ngay từ cache. Idle 0 frame/6s."
 }
