@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "0.14.11",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.11/MeowHome-65.apk",
-  "sha256": "cf6b5318fafbba1f9008335216ed21ca79e912904eab846efd5191e7d5f4dda0",
+  "versionCode": 66,
+  "versionName": "0.14.12",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.12/MeowHome-66.apk",
+  "sha256": "b1958deb7429ff26bf20180e2d320f9e622f01b23bc34d2c20d2aa2324875e85",
   "sizeBytes": 2306221,
-  "notes": "0.14.11 (code 65): launcher tự kẹp cỡ chữ hệ thống vào 0.80-1.15 để font máy to không vỡ bố cục (máy đang để 0.85 vẫn giữ nguyên). Nền 0.14.10 ảnh nền tuỳ chọn + đặt hình nền máy."
+  "notes": "0.14.12 (code 66): trung lập hoá text hiển thị trong Cài đặt (0 token cá nhân sót theo danh sách đóng băng; QE 3 tuyến PASS, law-check 0 FAIL). Phạm vi chỉ màn Cài đặt; default vuốt không đổi. G4 máy thật: nợ đo bù."
 }
