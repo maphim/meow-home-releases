@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "0.14.13",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.13/MeowHome-67.apk",
-  "sha256": "eae7ac58457e6171dc0912d99bd73c5e272dc93f242574b98387c1121a3c956a",
-  "sizeBytes": 2306221,
-  "notes": "0.14.13 (code 67): tự hiện màn hình chờ sau mở khoá (tuỳ chọn, mặc định tắt) trong Cài đặt > Giao diện. Launcher không can thiệp được bản thân màn hình khoá hệ thống (Android chặn app thường) — đồng hồ/font khoá vẫn do máy định, ảnh nền đổi được qua nút đặt hình nền máy."
+  "versionCode": 68,
+  "versionName": "0.14.14",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.14/MeowHome-68.apk",
+  "sha256": "a90acbdb9c8cd589d22f70b64c754551cfa5da394d93aeae7e11826cf3aaad72",
+  "sizeBytes": 2306353,
+  "notes": "0.14.14 (code 68): tuỳ chọn Thay màn hình khoá — LockActivity showWhenLocked hiện đè lên màn khoá khi bấm nguồn (chỉ khi máy vuốt mở, không mã/vân tay, đã cấp quyền vẽ đè); chạm để mở khoá hệ thống rồi vào trang chủ. Máy có khoá bảo mật thì Android chặn vẽ đè lên lớp nhập mã."
 }
