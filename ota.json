@@ -1,8 +1,8 @@
 {
-  "versionCode": 66,
-  "versionName": "0.14.12",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.12/MeowHome-66.apk",
-  "sha256": "b1958deb7429ff26bf20180e2d320f9e622f01b23bc34d2c20d2aa2324875e85",
+  "versionCode": 67,
+  "versionName": "0.14.13",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.13/MeowHome-67.apk",
+  "sha256": "eae7ac58457e6171dc0912d99bd73c5e272dc93f242574b98387c1121a3c956a",
   "sizeBytes": 2306221,
-  "notes": "0.14.12 (code 66): trung lập hoá text hiển thị trong Cài đặt (0 token cá nhân sót theo danh sách đóng băng; QE 3 tuyến PASS, law-check 0 FAIL). Phạm vi chỉ màn Cài đặt; default vuốt không đổi. G4 máy thật: nợ đo bù."
+  "notes": "0.14.13 (code 67): tự hiện màn hình chờ sau mở khoá (tuỳ chọn, mặc định tắt) trong Cài đặt > Giao diện. Launcher không can thiệp được bản thân màn hình khoá hệ thống (Android chặn app thường) — đồng hồ/font khoá vẫn do máy định, ảnh nền đổi được qua nút đặt hình nền máy."
 }
