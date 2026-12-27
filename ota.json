@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "0.14.9",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.9/MeowHome-63.apk",
-  "sha256": "5825d59d0e81111483dbe9646a432b9d1297f8b17e11612b0d11899a0470a295",
-  "sizeBytes": 2306185,
-  "notes": "0.14.9 (code 63): font theo theme áp hết cho chi tiết bài viết + màn Thời tiết + hộp thoại Cập nhật (Doodle ra Geist Mono toàn app); thân bài giữ 15sp đọc dài. Nền 0.14.8 cỡ chữ tin tức bằng hàng thời tiết."
+  "versionCode": 64,
+  "versionName": "0.14.10",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.10/MeowHome-64.apk",
+  "sha256": "0b1d03c9a9b1f121342b26df9ba702de7eaf3c6fb04cd631812909318518d7e2",
+  "sizeBytes": 2306221,
+  "notes": "0.14.10 (code 64): ảnh nền tuỳ chọn kiểu Telegram (chọn ảnh của anh làm tường trong app + Thời tiết) và nút Đặt làm hình nền máy cho màn hình chính + màn khoá qua WallpaperManager; đồng hồ/font màn khoá hệ thống vẫn do máy định (không có API cho app thường)."
 }
