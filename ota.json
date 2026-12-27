@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "0.14.16",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.16/MeowHome-70.apk",
-  "sha256": "026907c72e63b9421ca50e9fa497c7538e479588fd2322d55ac823a0d7471f60",
-  "sizeBytes": 2306341,
-  "notes": "0.14.16 (code 70): hết nháy màn hình trắng lúc bật sáng mở khoá — nền cửa sổ màn khoá thay thế đặt sẵn theo kiểu đang dùng. Nền 0.14.15 sửa lỗi khoá máy tự bật sáng, 0.14.14 thay màn khoá vuốt mở."
+  "versionCode": 71,
+  "versionName": "0.14.17",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.17/MeowHome-71.apk",
+  "sha256": "b9a4a69bf5ae799f92634aa679daa74fe917f9491c97cc80e900601929a37f2c",
+  "sizeBytes": 2306337,
+  "notes": "0.14.17 (code 71): Cài đặt kiểu iOS tối giản — hàng công tắc chuẩn thay cụm nút Bật/Tắt, bỏ chú thích dài (chỉ giữ cảnh báo ngắn khi máy đặt khoá bảo mật). Nền 0.14.16 hết nháy trắng lúc mở khoá, 0.14.15 sửa khoá máy tự bật sáng, 0.14.14 thay màn khoá vuốt mở."
 }
