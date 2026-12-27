@@ -1,8 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "0.14.14",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.14/MeowHome-68.apk",
-  "sha256": "a90acbdb9c8cd589d22f70b64c754551cfa5da394d93aeae7e11826cf3aaad72",
-  "sizeBytes": 2306353,
-  "notes": "0.14.14 (code 68): tuỳ chọn Thay màn hình khoá — LockActivity showWhenLocked hiện đè lên màn khoá khi bấm nguồn (chỉ khi máy vuốt mở, không mã/vân tay, đã cấp quyền vẽ đè); chạm để mở khoá hệ thống rồi vào trang chủ. Máy có khoá bảo mật thì Android chặn vẽ đè lên lớp nhập mã."
+  "versionCode": 69,
+  "versionName": "0.14.15",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.15/MeowHome-69.apk",
+  "sha256": "b1b605ec1ff28e51ef49147313bbf10a565f32e9398bd56dafd83eee3bb68516",
+  "sizeBytes": 2306333,
+  "notes": "0.14.15 (code 69): sửa lỗi khoá máy tự bật sáng màn hình (turnScreenOn) — nay màn khoá thay thế chỉ hiện khi bật sáng để mở khoá; tắt màn hình là tắt hẳn."
 }
