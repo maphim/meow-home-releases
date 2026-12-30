@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "0.14.17",
-  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.17/MeowHome-71.apk",
-  "sha256": "b9a4a69bf5ae799f92634aa679daa74fe917f9491c97cc80e900601929a37f2c",
-  "sizeBytes": 2306337,
-  "notes": "0.14.17 (code 71): Cài đặt kiểu iOS tối giản — hàng công tắc chuẩn thay cụm nút Bật/Tắt, bỏ chú thích dài (chỉ giữ cảnh báo ngắn khi máy đặt khoá bảo mật). Nền 0.14.16 hết nháy trắng lúc mở khoá, 0.14.15 sửa khoá máy tự bật sáng, 0.14.14 thay màn khoá vuốt mở."
+  "versionCode": 72,
+  "versionName": "0.14.18",
+  "apkUrl": "https://github.com/maphim/meow-home-releases/releases/download/v0.14.18/MeowHome-72.apk",
+  "sha256": "f926d7c0c56d70fa3180b74f195b84bfd2a87fed4ba35c1480b78512685843c2",
+  "sizeBytes": 2306341,
+  "notes": "0.14.18 (code 72): App thường dùng lên đầu ngăn ứng dụng — Meow ghi lượt mở mỗi app (không cần quyền nhạy cảm); đã cấp Usage access thì thêm mốc dùng 30 ngày từ hệ thống. Xếp theo số lượt mở giảm dần, app chưa hay dùng giữ nguyên A–Z. Tắt được ở Cài đặt → Dữ liệu → 'App hay dùng lên đầu' (mặc định bật). Nền 0.14.17 Cài đặt kiểu iOS."
 }
